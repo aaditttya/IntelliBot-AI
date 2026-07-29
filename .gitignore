@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Database
+*.db
+backend/intellibot.db
+
+# AI generated data
+uploads/
+backend/uploads/
+vector_db/
+backend/vector_db/
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+# ==========================
+# Chroma Vector Database
+# ==========================
+
+backend/data/
+backend/data/chroma/

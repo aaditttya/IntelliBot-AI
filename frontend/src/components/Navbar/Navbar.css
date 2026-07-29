@@ -1,0 +1,145 @@
+.navbar {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 0 50px;
+}
+
+.logo {
+  flex-shrink: 0;
+  color: #f8fafc;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #a78bfa;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links a {
+  position: relative;
+  color: #cbd5e1;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7c3aed, #22d3ee);
+  transition: width 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.login-btn {
+  flex-shrink: 0;
+  border: none;
+  border-radius: 11px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.24);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 35px rgba(124, 58, 237, 0.38);
+}
+
+.menu-toggle {
+  display: none;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 10px;
+  padding: 9px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #f8fafc;
+  font-size: 23px;
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    min-height: 72px;
+    padding: 0 22px;
+  }
+
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    margin-left: auto;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 76px;
+    left: 22px;
+    right: 22px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 18px;
+    background: rgba(7, 17, 31, 0.96);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.42);
+    backdrop-filter: blur(20px);
+  }
+
+  .nav-links-open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .nav-links a:hover {
+    background: rgba(124, 58, 237, 0.1);
+  }
+
+  .nav-links a::after {
+    display: none;
+  }
+
+  .login-btn {
+    display: none;
+  }
+}
